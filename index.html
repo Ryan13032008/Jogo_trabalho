@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="particles-js"></div>
+
+    <div class="top-score-container">
+        <span class="score-label">PONTUAÇÃO:</span>
+        <span class="score-value" id="score">00</span>
+    </div>
+
+    <div class="game-board">
+        <div class="color" id="c1"></div>
+        <div class="color" id="c2"></div>
+        <div class="color" id="c3"></div>
+        <div class="color" id="c4"></div>
+
+        <div class="game-center">
+            <button id="start-btn">Iniciar</button>
+            <div class="message" id="message"></div>
+        </div>
+
+        <div class="level-indicator" id="level" style="display:none;">1</div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="scrip.js"></script>
+</body>
+
+</html>
